@@ -38,4 +38,10 @@
   </tr>
 </table>
 
-<p align="center"><sub>Swift · Kotlin · PHP · JavaScript</sub></p>
+---
+
+<h3 align="center">Tech stack · Tecnologias</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=swift,kotlin,php,html,css,js,py,docker,mysql,git,github&perline=6&theme=dark" alt="Swift, Kotlin, PHP, HTML, CSS, JavaScript, Python, Docker, MySQL, Git and GitHub">
+</p>
