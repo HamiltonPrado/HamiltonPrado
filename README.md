@@ -31,9 +31,9 @@
       <sub>PHP · HTML · MySQL</sub>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/HamiltonPrado/FranobasInc">FranobasInc</a></strong><br>
-      An Android app.<br>
-      <sub>Kotlin</sub>
+      <strong><a href="https://github.com/HamiltonPrado/lumen-mac">Lumen</a></strong><br>
+      A native, ad-free YouTube app for macOS, with Liquid Glass design.<br>
+      <sub>Swift · SwiftUI · WebKit</sub>
     </td>
   </tr>
 </table>
